@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Enzo11/compare2Fileusinfpython/master/assets/hero.svg" width="100%" alt="FILE COMPARE animated banner" />
+
+</div>
+
 # Compare Excel Files with Python
 
 A Python project intended to compare two Excel files and generate an output showing their differences.
