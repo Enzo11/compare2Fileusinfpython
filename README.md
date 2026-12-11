@@ -12,6 +12,16 @@ A Python project intended to compare two Excel files and generate an output show
 
 The original project describes an Excel-file comparison workflow. Check the source code to confirm which workbook formats, comparison rules, and output format are currently supported.
 
+## Comparison flow
+
+```mermaid
+flowchart LR
+  A[Workbook A] --> C[Comparison script]
+  B[Workbook B] --> C
+  C --> D[Differences]
+  D --> E[Output file]
+```
+
 ## Before running
 
 - Keep an unchanged backup of both input workbooks.
