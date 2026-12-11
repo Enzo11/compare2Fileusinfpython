@@ -1,2 +1,22 @@
-# compare2Fileusinfpython
-Compare 2 excel File using python and genrate its output
+# Compare Excel Files with Python
+
+A Python project intended to compare two Excel files and generate an output showing their differences.
+
+## Overview
+
+The original project describes an Excel-file comparison workflow. Check the source code to confirm which workbook formats, comparison rules, and output format are currently supported.
+
+## Before running
+
+- Keep an unchanged backup of both input workbooks.
+- Review the script for the expected input file paths and output location.
+- Install the Python packages imported by the project.
+- Test with copies of small workbooks before processing important data.
+
+## Status
+
+A small Python utility experiment. Setup instructions and examples should be aligned with the current source code.
+
+## License
+
+No license is specified in this repository. All rights reserved unless a license is added.
